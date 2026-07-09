@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>다양한 생물과 우리 생활 학습지</title>
+  <style>
+    @font-face {
+      font-family: "NanumSquareRoundB";
+      src: url("./NanumFontSetup_TTF_SQUARE_ROUND/NanumSquareRoundB.ttf") format("truetype");
+      font-weight: 700;
+      font-style: normal;
+    }
+
+    @font-face {
+      font-family: "NanumSquareRoundEB";
+      src: url("./NanumFontSetup_TTF_SQUARE_ROUND/NanumSquareRoundEB.ttf") format("truetype");
+      font-weight: 800;
+      font-style: normal;
+    }
+
+    @page {
+      size: A4;
+      margin: 8mm;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      color: #000;
+      background: #f3f4f6;
+      font-family: "NanumSquareRoundB", "Hancom Gothic Bold", "NanumSquare Regular", "Noto Sans KR", "Malgun Gothic", "Apple SD Gothic Neo", Arial, sans-serif;
+      line-height: 1.45;
+    }
+
+    .page {
+      width: 210mm;
+      min-height: 297mm;
+      margin: 0 auto;
+      padding: 10mm;
+      background: #ffffff;
+      border-top: 6px solid #111827;
+    }
+
+    .title-row {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      border-bottom: 1.5px solid #111827;
+      padding-bottom: 11px;
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      margin: 0;
+      color: #000;
+      font-size: 26px;
+      line-height: 1.25;
+      letter-spacing: 0;
+      word-break: keep-all;
+      font-family: "NanumSquareRoundEB", "NanumSquareRoundB", "Hancom Gothic Bold", sans-serif;
+    }
+
+    .meta {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 6px;
+      font-size: 17px;
+      white-space: nowrap;
+    }
+
+    .goal {
+      margin: 0 0 11px;
+      padding: 7px 10px;
+      border: 1px solid #d1d5db;
+      background: #ffffff;
+      font-size: 17px;
+      font-weight: 700;
+      font-family: "NanumSquareRoundEB", "NanumSquareRoundB", "Hancom Gothic Bold", sans-serif;
+      line-height: 1.35;
+      word-break: keep-all;
+      white-space: nowrap;
+      text-align: center;
+    }
+
+    section {
+      margin-top: 10px;
+      padding: 0;
+      border: 1px solid transparent;
+      background: transparent;
+    }
+
+    h2 {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin: 0;
+      padding: 7px 10px;
+      border-bottom: 1px solid transparent;
+      color: #000;
+      background: transparent;
+      font-size: 19px;
+      font-family: "NanumSquareRoundEB", "NanumSquareRoundB", "Hancom Gothic Bold", sans-serif;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      table-layout: fixed;
+      font-size: 16px;
+    }
+
+    th,
+    td {
+      border: 1px solid #d1d5db;
+      padding: 7px 8px;
+      vertical-align: middle;
+      word-break: keep-all;
+    }
+
+    th {
+      background: #f3f4f6;
+      color: #000;
+      font-weight: 800;
+      font-family: "NanumSquareRoundEB", "NanumSquareRoundB", "Hancom Gothic Bold", sans-serif;
+      text-align: center;
+    }
+
+    td:first-child {
+      text-align: center;
+      font-weight: 400;
+      background: #ffffff;
+      min-height: 42px;
+    }
+
+    .empty-cell {
+      height: 32px;
+    }
+
+    .word-bank {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 8px 10px;
+      min-height: 30px;
+      padding: 5px 9px;
+      border: 1px solid #d1d5db;
+      background: #ffffff;
+      font-size: 17px;
+      font-weight: 800;
+      font-family: "NanumSquareRoundEB", "NanumSquareRoundB", "Hancom Gothic Bold", sans-serif;
+      text-align: center;
+      word-break: keep-all;
+    }
+
+    .answer-cell {
+      height: 34px;
+      background: #ffffff;
+    }
+
+    .feature-text {
+      text-align: left !important;
+      font-weight: 400;
+    }
+
+    @media print {
+      body {
+        background: #fff;
+      }
+
+      .page {
+        width: auto;
+        min-height: auto;
+        margin: 0;
+        padding: 6mm 0 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <div class="title-row">
+      <div>
+        <h1>작지만 중요한 생물,<br>우리 생활과 어떻게 연결될까?</h1>
+      </div>
+      <div class="meta" aria-label="학생 정보">
+        <span>( &nbsp;&nbsp;&nbsp; )학년 ( &nbsp;&nbsp;&nbsp; )반</span>
+        <span>이름 ( &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; )</span>
+      </div>
+    </div>
+
+    <p class="goal">학습 목표: 다양한 생물을 구분하고, 미생물이 우리 생활에 이용되는 사례를 설명할 수 있다.</p>
+
+    <section>
+      <h2>1. 대표 생물과 특징을 보고 알맞은 생물 무리를 써 봅시다.</h2>
+      <table>
+        <colgroup>
+          <col style="width: 20%;">
+          <col style="width: 27%;">
+          <col style="width: 53%;">
+        </colgroup>
+        <thead>
+          <tr>
+            <th>생물 무리</th>
+            <th>대표 생물</th>
+            <th>특징</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="empty-cell"></td>
+            <td>짚신벌레, 해캄, 아메바</td>
+            <td>주로 연못이나 하천에 살며 현미경으로 관찰합니다.</td>
+          </tr>
+          <tr>
+            <td class="empty-cell"></td>
+            <td>버섯, 곰팡이, 이스트</td>
+            <td>스스로 양분을 만들지 못하고 포자로 번식합니다.</td>
+          </tr>
+          <tr>
+            <td class="empty-cell"></td>
+            <td>유산균, 고초균, 대장균</td>
+            <td>매우 작아 현미경으로 관찰하며 우리 생활에 이롭거나 해로울 수 있습니다.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>2. 설명에 알맞은 생물 이름을 보기에서 골라 쓰세요.</h2>
+      <div class="word-bank">보기: 유산균, 버섯, 짚신벌레, 곰팡이, 해캄</div>
+      <table>
+        <colgroup>
+          <col style="width: 74%;">
+          <col style="width: 26%;">
+        </colgroup>
+        <thead>
+          <tr>
+            <th>특징</th>
+            <th>생물 이름</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="feature-text">몸이 짚신처럼 길쭉한 모양입니다.</td>
+            <td class="answer-cell"></td>
+          </tr>
+          <tr>
+            <td class="feature-text">초록색 실 모양으로 물속에서 볼 수 있습니다.</td>
+            <td class="answer-cell"></td>
+          </tr>
+          <tr>
+            <td class="feature-text">갓과 자루가 있고 죽은 나무나 낙엽에서 양분을 얻습니다.</td>
+            <td class="answer-cell"></td>
+          </tr>
+          <tr>
+            <td class="feature-text">오래된 빵이나 과일에 솜털처럼 생기기도 합니다.</td>
+            <td class="answer-cell"></td>
+          </tr>
+          <tr>
+            <td class="feature-text">김치나 요구르트를 만드는 데 도움을 줍니다.</td>
+            <td class="answer-cell"></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>3. 아래 생물을 이용해 만들 수 있는 음식을 보기에서 골라 쓰세요.</h2>
+      <div class="word-bank">보기: 식초, 요구르트, 빵, 낫토, 김치, 청국장, 치즈</div>
+      <table>
+        <colgroup>
+          <col style="width: 28%;">
+          <col style="width: 72%;">
+        </colgroup>
+        <thead>
+          <tr>
+            <th>생물</th>
+            <th>만들 수 있는 음식</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>이스트</td>
+            <td class="answer-cell"></td>
+          </tr>
+          <tr>
+            <td>유산균</td>
+            <td class="answer-cell"></td>
+          </tr>
+          <tr>
+            <td>고초균</td>
+            <td class="answer-cell"></td>
+          </tr>
+          <tr>
+            <td>아세트산균</td>
+            <td class="answer-cell"></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+  </main>
+</body>
+</html>
